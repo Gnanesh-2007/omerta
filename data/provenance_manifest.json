@@ -1,0 +1,24 @@
+{
+  "pipeline_name": "OMERTA MTMC Vehicle Tracking & Visual Re-Identification",
+  "dataset": "AI City Challenge (CityFlow MTMC Benchmark)",
+  "source_data_directory": "C:\\Users\\maram\\Downloads\\AICity22_Track1_MTMC_Tracking\\train",
+  "processing_timestamp": "2026-08-31T00:42:43.061617",
+  "system_metrics": {
+    "total_cameras_processed": 36,
+    "total_raw_detection_frames": 67947,
+    "total_camera_stays_linked": 808,
+    "total_verified_vehicle_identities": 184,
+    "total_inter_camera_transitions": 624,
+    "avg_reid_similarity_confidence": 76.65,
+    "high_medium_confidence_percentage": 94.6
+  },
+  "provenance_artifacts": [
+    "data/tracking_results.csv",
+    "data/reid_results.csv",
+    "data/trajectory_results.csv",
+    "data/video_manifest.json",
+    "omerta_surveillance.db",
+    "vehicle_journeys.json",
+    "low_confidence_matches.csv"
+  ]
+}

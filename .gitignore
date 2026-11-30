@@ -1,0 +1,41 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Large raw video demo files
+*.avi
+*.webm
+*.pt
+cloudflared.exe
+tracking_demo.mp4
+c001_demo.mp4
+test_codec.mp4
+
+# Large raw training folders
+vehicle_crops/
+multicamera_vehicle_crops/
+plate_detections/
+plate_ocr/
+multicamera_plate_detections/
+multicamera_gt_results/
+journey_results/
+best_vehicle_frames/
+best_multicamera_frames/
+best_plate_crops/
+best_plate_frames/
+annotated_videos/
+
+# System logs
+.system_generated/
+*.log
+
+# Generated media streams & large standalone HTML reports (host via GitHub Releases)
+annotated_frames/
+web_videos/
+*.mp4
+omerta_journey_dashboard.html
+omerta_visual_report.html

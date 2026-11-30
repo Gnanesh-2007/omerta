@@ -1,0 +1,128 @@
+[
+  {
+    "camera_key": "S04/c021",
+    "scen": "S04",
+    "cam": "c021",
+    "video_file": "S04_c021_tracking.mp4",
+    "total_frames": 310,
+    "duration_s": 31.0,
+    "total_records": 452
+  },
+  {
+    "camera_key": "S04/c018",
+    "scen": "S04",
+    "cam": "c018",
+    "video_file": "S04_c018_tracking.mp4",
+    "total_frames": 418,
+    "duration_s": 41.8,
+    "total_records": 343
+  },
+  {
+    "camera_key": "S04/c016",
+    "scen": "S04",
+    "cam": "c016",
+    "video_file": "S04_c016_tracking.mp4",
+    "total_frames": 310,
+    "duration_s": 31.0,
+    "total_records": 710
+  },
+  {
+    "camera_key": "S04/c017",
+    "scen": "S04",
+    "cam": "c017",
+    "video_file": "S04_c017_tracking.mp4",
+    "total_frames": 281,
+    "duration_s": 28.1,
+    "total_records": 356
+  },
+  {
+    "camera_key": "S04/c019",
+    "scen": "S04",
+    "cam": "c019",
+    "video_file": "S04_c019_tracking.mp4",
+    "total_frames": 460,
+    "duration_s": 46.0,
+    "total_records": 399
+  },
+  {
+    "camera_key": "S04/c020",
+    "scen": "S04",
+    "cam": "c020",
+    "video_file": "S04_c020_tracking.mp4",
+    "total_frames": 473,
+    "duration_s": 47.3,
+    "total_records": 452
+  },
+  {
+    "camera_key": "S04/c022",
+    "scen": "S04",
+    "cam": "c022",
+    "video_file": "S04_c022_tracking.mp4",
+    "total_frames": 310,
+    "duration_s": 31.0,
+    "total_records": 614
+  },
+  {
+    "camera_key": "S04/c026",
+    "scen": "S04",
+    "cam": "c026",
+    "video_file": "S04_c026_tracking.mp4",
+    "total_frames": 710,
+    "duration_s": 71.0,
+    "total_records": 1888
+  },
+  {
+    "camera_key": "S04/c033",
+    "scen": "S04",
+    "cam": "c033",
+    "video_file": "S04_c033_tracking.mp4",
+    "total_frames": 350,
+    "duration_s": 35.0,
+    "total_records": 2507
+  },
+  {
+    "camera_key": "S01/c001",
+    "scen": "S01",
+    "cam": "c001",
+    "video_file": "S01_c001_tracking.mp4",
+    "total_frames": 1955,
+    "duration_s": 195.5,
+    "total_records": 3312
+  },
+  {
+    "camera_key": "S01/c002",
+    "scen": "S01",
+    "cam": "c002",
+    "video_file": "S01_c002_tracking.mp4",
+    "total_frames": 2110,
+    "duration_s": 211.0,
+    "total_records": 6324
+  },
+  {
+    "camera_key": "S01/c003",
+    "scen": "S01",
+    "cam": "c003",
+    "video_file": "S01_c003_tracking.mp4",
+    "total_frames": 1996,
+    "duration_s": 199.6,
+    "total_records": 6680
+  },
+  {
+    "camera_key": "S01/c004",
+    "scen": "S01",
+    "cam": "c004",
+    "video_file": "S01_c004_tracking.mp4",
+    "total_frames": 2110,
+    "duration_s": 211.0,
+    "total_records": 6016
+  },
+  {
+    "camera_key": "S01/c005",
+    "scen": "S01",
+    "cam": "c005",
+    "video_file": "S01_c005_tracking.mp4",
+    "total_frames": 2110,
+    "duration_s": 211.0,
+    "total_records": 12205
+  }
+]

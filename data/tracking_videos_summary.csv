@@ -1,0 +1,15 @@
+camera_key,scen,cam,video_file,total_frames,duration_s,total_records
+S04/c021,S04,c021,S04_c021_tracking.mp4,310,31.0,452
+S04/c018,S04,c018,S04_c018_tracking.mp4,418,41.8,343
+S04/c016,S04,c016,S04_c016_tracking.mp4,310,31.0,710
+S04/c017,S04,c017,S04_c017_tracking.mp4,281,28.1,356
+S04/c019,S04,c019,S04_c019_tracking.mp4,460,46.0,399
+S04/c020,S04,c020,S04_c020_tracking.mp4,473,47.3,452
+S04/c022,S04,c022,S04_c022_tracking.mp4,310,31.0,614
+S04/c026,S04,c026,S04_c026_tracking.mp4,710,71.0,1888
+S04/c033,S04,c033,S04_c033_tracking.mp4,350,35.0,2507
+S01/c001,S01,c001,S01_c001_tracking.mp4,1955,195.5,3312
+S01/c002,S01,c002,S01_c002_tracking.mp4,2110,211.0,6324
+S01/c003,S01,c003,S01_c003_tracking.mp4,1996,199.6,6680
+S01/c004,S01,c004,S01_c004_tracking.mp4,2110,211.0,6016
+S01/c005,S01,c005,S01_c005_tracking.mp4,2110,211.0,12205
